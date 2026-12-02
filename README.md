@@ -12,7 +12,7 @@ Does NO2 in Munich differ between traffic and background stations, between weekd
 ![Power BI report](powerbi_report.png)
 ![Tableau dashboard](tableau_dashboard.png)
 
-Both dashboards show: mean value by station, daily values over time, and daily temperature against value, with filters for pollutant and station type. NO2 is selected by default.
+Both dashboards show: mean value by station, daily values over time, and daily temperature against value, with filters for pollutant and station type. NO2 is selected by default. In the Power BI scatter, each day has one point per station type. In the Tableau scatter, each day has one point (mean of the selected stations).
 
 ## Data
 - Air quality: Umweltbundesamt (UBA) Luftdaten API, hourly NO2 and PM10, 2025, four Munich stations. Source: "Umweltbundesamt mit Daten der Messnetze der Länder und des Bundes". Licence: Datenlizenz Deutschland – Namensnennung – Version 2.0 (as listed in the catalogue record for the API).
